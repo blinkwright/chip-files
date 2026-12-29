@@ -1,0 +1,3 @@
+# The files stay byte for byte as their manufacturer wrote them.
+* text=auto eol=lf
+*.svd -text

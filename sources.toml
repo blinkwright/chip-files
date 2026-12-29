@@ -1,0 +1,144 @@
+# Where each file comes from. `python3 check.py` compares it with the files.
+
+[source.stm32cubeprogrammer]
+name = "STM32CubeProgrammer"
+version = "2.24.0"
+system = "macOS"
+folder = "SVD"
+website = "https://www.st.com/en/development-tools/stm32cubeprog.html"
+
+[[file]]
+path = "svd/st/STM32F100.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 501749
+sha256 = "0074b326892f185dc050989a6a4b5500b4333e9880eecc3b9771ec1e7717db64"
+
+[[file]]
+path = "svd/st/STM32F101.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 1296107
+sha256 = "94f2a815e3f6260e38077c9d6ceb76f61a9725da62e1aad0d5a590d715bff493"
+
+[[file]]
+path = "svd/st/STM32F102.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 1028869
+sha256 = "c13ebaa6f6d2689f80795eaf7dc422abe8931479db9468bd0a0e43ddc635738b"
+
+[[file]]
+path = "svd/st/STM32F103.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 1091482
+sha256 = "9ad48cd324c219cd39d6352e6e478ca9a4eb453aa76a8949a7c15496c872645f"
+
+[[file]]
+path = "svd/st/STM32F105.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2024 STMicroelectronics"
+size = 1138353
+sha256 = "1a34ef92e93996596e279bf6c992bf4ff310c881b75c10adbb7bc40b8b3986e3"
+
+[[file]]
+path = "svd/st/STM32F107.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 1423675
+sha256 = "8c43f3c4a3d9fe6483a047da21c52f3fce795ca562856763325ef7cee4044979"
+
+[[file]]
+path = "svd/st/STM32U396.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2026 STMicroelectronics"
+size = 13042360
+sha256 = "6bbe496bb721fc8a77caaede8fe6073bd13e4f9431297ed249c2ade72e124e8c"
+
+[[file]]
+path = "svd/st/STM32U3A6.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2026 STMicroelectronics"
+size = 13175605
+sha256 = "b3b0aef6199812e2f91f46d9c4a3ef5e0e35685af218cdcacaae23ea154935cd"
+
+[[file]]
+path = "svd/st/STM32V863.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2026 STMicroelectronics"
+size = 35633857
+sha256 = "700c6fb199b94fe531580dfe9dabfbab02abc6959e81c8c4b7c0bb4fae92392e"
+
+[[file]]
+path = "svd/st/STM32V873.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2026 STMicroelectronics"
+size = 35994676
+sha256 = "bc989b488507fdc9d73f9338510932a74e3c2aad57f1ea2206caa819ed71f178"
+
+[[file]]
+path = "svd/st/STM32WB1MM_CM4.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2021 STMicroelectronics"
+size = 1026458
+sha256 = "363939ab3ca4bb4cd5ff0a366bdd9d8b77f137c656c60d2792547d398775af24"
+
+[[file]]
+path = "svd/st/STM32WBA20.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 2601781
+sha256 = "235474ed95d13921e7d46aa29d70b849724dbdc14ad6bdf9ff25c9f1b612aaf1"
+
+[[file]]
+path = "svd/st/STM32WBA22.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 2548242
+sha256 = "0042b0631df0caf20e1fbba1cccf83551412cbb829eb0c1f11e50553d5de33af"
+
+[[file]]
+path = "svd/st/STM32WBA24.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 3567606
+sha256 = "c9783bf3854640f51498ae9b29bb1b7088df39b7775c18e1273fd758bdffe8cb"
+
+[[file]]
+path = "svd/st/STM32WBA2M.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2025 STMicroelectronics"
+size = 3564834
+sha256 = "c579b86b5b604481ec07a47a24b290e5971b5b17f8ea4f2cc3d750cd9a353415"
+
+[[file]]
+path = "svd/st/STM32WL40.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2026 STMicroelectronics"
+size = 5026826
+sha256 = "c7c4b63e6a586a40fb134a1a23063f1cd4c2e3f4d9ceffc45826034fd9c961bf"
+
+[[file]]
+path = "svd/st/STM32WL41.svd"
+source = "stm32cubeprogrammer"
+licence = "Apache-2.0"
+copyright = "Copyright (c) 2026 STMicroelectronics"
+size = 5281468
+sha256 = "9558ba4d60b2fdf0103232737c71e2a2e90de4207c51edd893362d60202a6e14"
